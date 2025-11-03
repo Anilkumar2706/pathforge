@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — PathForge Automations</title>
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="PathForge logo"/>
+        <span>PathForge Automations</span>
+      </a>
+      <div class="links">
+        <a  href="index.html">Home</a>
+        <a  href="about.html">About</a>
+        <a  href="services.html">Services</a>
+        <a  href="projects.html">Projects</a>
+        <a style="color:#fff" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="grid" style="grid-template-columns:1.2fr .8fr">
+        <form class="card" action="https://formsubmit.co/pathforge.automations@gmail.com" method="POST" target="_blank" rel="noopener">
+          <input type="hidden" name="_subject" value="New inquiry from PathForge website" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <label>Name<br><input required name="name" placeholder="Your name" /></label>
+          <label>Email<br><input required type="email" name="email" placeholder="you@example.com" /></label>
+          <label>Message<br><textarea required name="message" placeholder="Tell us about your project" rows="5"></textarea></label>
+          <button class="btn" type="submit">Send</button>
+          <p class="muted">Submissions go directly to <strong>pathforge.automations@gmail.com</strong>. You’ll receive an auto‑reply confirmation.</p>
+        </form>
+        <div class="card">
+          <p><strong>Email:</strong> <a href="mailto:pathforge.automations@gmail.com">pathforge.automations@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+917995982418">+91 79959 82418</a></p>
+          <p class="muted">We respond within 24 hours on business days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> PathForge Automations. All rights reserved.
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
